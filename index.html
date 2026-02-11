@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Loving Homes</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./icons/hotel_poster_holiday_icon_188534.png">
+</head>
+
+<body>
+
+<header>
+    <h2><a href="#" class="logo">Loving Homes</a></h2>
+
+    <ul>
+        <li><a href="#">الحجوزات</a></li>
+        <li><a href="#">العروض</a></li>
+        <li><a href="#">اتصل بنا</a></li>
+        <li><a href="#">من نحن</a></li>
+        <li><a href="#">الخدمات</a></li>
+        <li><a href="./form.html">تسجيل الدخول</a></li>
+    </ul>
+</header>
+
+<h2 id="date"></h2>
+
+<div class="row">
+    <h1>Loving Homes اهلا وسهلا في موقع</h1>
+
+    <div class="gallery-box">
+        <img src="./image/pexels-castorlystock-3761182.jpg" id="gallery">
+        <ul class="gallery-btns">
+            <li class="btn">01</li>
+            <li class="btn">02</li>
+            <li class="btn">03</li>
+            <li class="btn">04</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    document.getElementById("date").innerHTML =
+        new Date().toLocaleDateString();
+</script>
+<script>
+    var btn = document.getElementsByClassName("btn");
+    var gallery = document.getElementById("gallery");
+
+    var image=[
+    
+    ]
+        
+    
+
+    for (let i = 0; i < btn.length; i++) {
+        btn[i].onclick = function () {
+            gallery.src = images[i];
+        };
+    }
+</script>
+
+
+
+</body>
+</html>
